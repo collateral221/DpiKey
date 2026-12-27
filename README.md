@@ -34,12 +34,3 @@ Add-MpPreference -ExclusionPath "C:\Path\To\DpiKey.exe"
 
 Both just add DpiKey to Windows' allow list on your own PC - the same thing you would do by hand. Nothing here disables your antivirus.
 
-## Help clear the false alarm for everyone
-
-Because the detection is a mistake, you can report it to Microsoft and they will usually clear it for all users:
-
-1. Go to the [Microsoft false-positive submission page](https://www.microsoft.com/en-us/wdsi/filesubmission).
-2. Upload **DpiKey.exe**, choose **Software developer** (or Home user), and mark it as an **incorrect detection / false positive**.
-3. Link this repository as the source.
-
-Once Microsoft reviews it, Defender stops flagging that build. Code-signing the app with a paid certificate would prevent the warnings up front; until then the steps above are the fix.
